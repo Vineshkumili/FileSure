@@ -1,0 +1,15 @@
+:root{--bg:#f5f7f8;--card:#fff;--ink:#17242d;--mute:#586873;--line:#d5dde2;--blue:#1f5f8b;--good:#237a57;--bad:#b23a48;--flag:#8a5a00;--tint:#fff4d6;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#10181e;--card:#17232b;--ink:#e7eef2;--mute:#9fb0bb;--line:#2e3e49;--blue:#74b4df;--good:#6fcca0;--bad:#f08c98;--flag:#f0c261;--tint:#33290f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:760px;margin:auto;padding:24px 16px 64px}h1,h2,h3{font-family:Georgia,serif;line-height:1.2}h1{font-size:clamp(1.7rem,6vw,2.5rem);margin:.2em 0}h2{margin:2em 0 .6em}h3{margin:0}
+.mute{color:var(--mute)}.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;margin:10px 0}
+.bar{display:grid;grid-template-columns:64px 1fr 100px;gap:8px;align-items:center;margin:5px 0;font-variant-numeric:tabular-nums}
+.track{height:16px}.fill{height:100%;background:var(--blue);min-width:2px;border-radius:2px}.p .fill{background:var(--good)}.p .neg{background:var(--bad)}.as .fill{opacity:.45;border:2px dashed var(--flag)}
+.num{text-align:right}.bar>span{white-space:nowrap}.tag{display:inline-block;background:var(--tint);color:var(--flag);border-radius:4px;padding:0 6px;font-size:.85rem}
+ul{padding-left:18px;margin:8px 0 0}textarea{display:block;margin:0 0 12px;width:100%;height:110px;font:13px monospace;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px}
+button{font:inherit;padding:8px 14px;border-radius:6px;border:1px solid var(--blue);background:var(--blue);color:var(--card);cursor:pointer}input{max-width:100%}
+.ok{color:var(--good);font-weight:600}.err{color:var(--bad);font-weight:600}summary{cursor:pointer;font-weight:600}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:20px 0}
+.keys>*{background:var(--card);padding:14px;color:inherit;text-decoration:none}.keys span{display:block;color:var(--mute);font-size:.85rem}.keys b{font:700 1.5rem Georgia,serif}.keys a b{color:var(--flag)}
+h1{border-bottom:3px solid var(--ink);padding-bottom:12px}.warn{border-left:4px solid var(--flag)}.box p{margin:6px 0 0}li{margin:6px 0}
+@media(max-width:480px){.keys{grid-template-columns:1fr}.bar{grid-template-columns:66px 1fr 82px;font-size:.9rem}}

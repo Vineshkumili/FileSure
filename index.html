@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Company story from filings</title>
+<link rel="stylesheet" href="styles.css"></head><body><main>
+<details class="box"><summary>Use a different filings file</summary>
+<p><input type="file" id="file" accept=".json" aria-label="Choose a JSON file"></p>
+<textarea id="text" aria-label="Paste filings JSON" placeholder="Or paste filings JSON here"></textarea>
+<p><button id="go">Show story</button> <button id="reset">Show sample</button></p></details>
+<p class="err" id="err" role="alert"></p><p class="ok" id="ok" role="status"></p><div id="out"></div></main>
+<script src="analyse.js"></script>
+<script src="app.js"></script></body></html>
